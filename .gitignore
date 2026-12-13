@@ -1,0 +1,24 @@
+# Python environments & caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Generated analysis reports
+analysis_report.html
+
+# Large local course artifacts (keep out of git history)
+basic-static-analysis-bass.zip
+*.mp4
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,12 @@
+python-magic; platform_system != "Windows"
+python-magic-bin; platform_system == "Windows"
+py7zr
+rarfile
+PyPDF2
+msoffcrypto-tool
+oletools
+olefile
+python-docx
+pefile
+tldextract
+reportlab
